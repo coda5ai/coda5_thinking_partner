@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512"
+     viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Coda5 Consulting logo</title>
+  <desc>Five colored panels around an open pentagon.</desc>
+  <polygon points="131.369668,51.133484 380.630332,51.133484 313.352494,143.733484 198.647506,143.733484" fill="#F82F2F"/>
+  <polygon points="394.383621,61.125833 471.409403,298.186813 362.551574,262.816760 327.105783,153.725833" fill="#E56B00"/>
+  <polygon points="466.156114,314.354773 264.500000,460.866516 264.500000,346.406621 357.298285,278.984721" fill="#EEE000"/>
+  <polygon points="247.500000,460.866516 45.843886,314.354773 154.701715,278.984721 247.500000,346.406621" fill="#00CE00"/>
+  <polygon points="40.590597,298.186813 117.616379,61.125833 184.894217,153.725833 149.448426,262.816760" fill="#3289FF"/>
+</svg>
